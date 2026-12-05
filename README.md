@@ -27,12 +27,14 @@
 | [0022-generate-parentheses](https://github.com/Aravind-7-77/Leetcode/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Aravind-7-77/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Aravind-7-77/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aravind-7-77/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Aravind-7-77/Leetcode/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Aravind-7-77/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Aravind-7-77/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aravind-7-77/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -70,4 +72,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Aravind-7-77/Leetcode/tree/master/0037-sudoku-solver) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aravind-7-77/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
