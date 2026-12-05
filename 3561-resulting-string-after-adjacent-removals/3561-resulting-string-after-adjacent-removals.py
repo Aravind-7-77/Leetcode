@@ -5,11 +5,8 @@ class Solution:
         if(len(s)==1): return a
         s = s[1:]
         for ch in s:
-            if len(a)!=0:
-                if abs(ord(ch)-ord(a[-1]))==1 or (a[-1]=='z' and ch=='a') or (a[-1]=='a' and ch=='z'):
-                    a=a[:-1]
-                else:
-                    a+=ch
+            if len(a)!=0 and (abs(ord(ch)-ord(a[-1]))==1 or (a[-1]=='z' and ch=='a') or (a[-1]=='a' and ch=='z')):
+                a=a[:-1]
             else:
                 a+=ch
         return a
