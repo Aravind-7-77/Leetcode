@@ -1,12 +1,10 @@
 class Solution:
     def smallestRepunitDivByK(self, k: int) -> int:
         if k%2==0:  return -1
-        c=1
         t=1%k
-        for i in range(k):
-            if t==0: return c
+        for i in range(1,k+1):
+            if t==0: return i
             t=((t*10)+1)%k
-            c+=1
         return -1
 
 
