@@ -60,6 +60,7 @@
 | [0001-two-sum](https://github.com/Aravind-7-77/Leetcode/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/Aravind-7-77/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Aravind-7-77/Leetcode/tree/master/0037-sudoku-solver) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Aravind-7-77/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Matrix
 |  |
 | ------- |
@@ -77,4 +78,12 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aravind-7-77/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Math
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Aravind-7-77/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Aravind-7-77/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
