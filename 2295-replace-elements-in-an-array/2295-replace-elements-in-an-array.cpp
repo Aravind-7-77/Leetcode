@@ -9,6 +9,7 @@ public:
         for(int i=0;i<op.size();i++){
             nums[mp[op[i][0]]]=op[i][1];
             mp[op[i][1]]=mp[op[i][0]];
+            mp.erase(op[i][0]);
         }
         return nums;
     }
