@@ -9,15 +9,8 @@ public:
                 mx1=abs(nums[i]);  
             }
             if(abs(nums[i])>mx2 && abs(nums[i])<mx1) mx2=abs(nums[i]);
-            if(nums[i]>=Mx1){
-                Mx2=Mx1; 
-                Mx1=nums[i];
-            }
-            if(abs(nums[i])>Mx2 && abs(nums[i])<Mx1) Mx2=abs(nums[i]);
         }
-        cout<<mx1<<mx2;
         long long x=1LL*mx1*mx2*100000;
-        // long long X=max(1LL*Mx1*Mx2*100000,-1LL*Mx1*Mx2*100000);
         return x;
     }
 };
