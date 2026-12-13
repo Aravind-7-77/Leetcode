@@ -1,25 +1,22 @@
 class Solution {
 public:
     vector<vector<int>> ans;
-    void fun(int idx,vector<int> &a,int n,int k){
-        if(a.size()==k) {
-            ans.push_back(a);
+    void comb(int idx,vector<int> &temp,int n,int k){
+        if(temp.size()==k){
+            ans.push_back(temp);
             return;
         }
-        for(int i=idx;i<=n;i++){
-            // if(vis[i]==0){
-                a.push_back(i);
-                // vis[i]=1;
-                idx++;
-                fun(idx,a,n,k);
-                // vis[i]=0;
-                a.pop_back();
-            // }
+        if(idx>n){
+            return;
         }
+        temp.push_back(idx);
+        comb(idx+1,temp,n,k);
+        temp.pop_back();
+        comb(idx+1,temp,n,k);
     }
     vector<vector<int>> combine(int n, int k) {
-        vector<int>a;
-        fun(1,a,n,k);
+        vector<int> temp;
+        comb(1,temp,n,k);
         return ans;
     }
 };
