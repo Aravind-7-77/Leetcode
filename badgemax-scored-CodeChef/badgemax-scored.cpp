@@ -13,8 +13,10 @@ for _ in range(int(input())):
         if d[ele]>1:
            c+=d[ele]
         else:
-            s+=1
-    if s==1: print(s+c)
+           s+=1
+    if n==1: print(0)
+    elif s==0: print(c)
+    elif s==1: print(s+c)
     else: print(c+2)
 
 // Synced seamlessly with LeetHub Pro
